@@ -34,6 +34,7 @@ const SignUp = () => {
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
                 <InputField 
                     name="fullName"
+                    type="email"
                     label="Full Name"
                     placeholder="John Doe"
                     register={register}

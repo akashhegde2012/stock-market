@@ -28,6 +28,7 @@ const SignIn = () => {
             <form className="space-y-5" onSubmit={handleSubmit(onSubmit)}>
                 <InputField
                     name="email"
+                    type="email"
                     placeholder="john@xyz.com"
                     label="Email"
                     register={register}
